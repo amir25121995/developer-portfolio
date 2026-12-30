@@ -382,10 +382,9 @@ function App() {
           <p className="project-category">PROJECT 02</p>
           <h3>SecureAuth</h3>
           <p>
-            I built a sign-in system that lets users review active sessions and
-            sign out one device without interrupting the others. Each session
-            has its own refresh token. I tested the logout flow in three
-            independent browser sessions.
+            Users can sign out one device or end every active session.
+            I built email verification and password recovery with one-time
+            codes, and added refresh token rotation to detect token reuse.
           </p>
 
           <div className="skill-tags">
@@ -394,6 +393,11 @@ function App() {
             <span>MongoDB</span>
             <span>JWT</span>
             <span>EJS</span>
+          </div>
+          <div className="project-links">
+            <a href="https://github.com/amir25121995/secureAuth" target="_blank" rel="noreferrer">
+              View SecureAuth on GitHub ↗
+            </a>
           </div>
         </div>
       </article>
