@@ -36,10 +36,9 @@ function App() {
           </h1>
 
           <p className="hero-description">
-            I'm a web developer with professional experience in PHP,
-            CodeIgniter, MySQL, and API development. I'm expanding
-            into React and the MERN stack by building practical,
-            real-world projects.
+            I have 3.5+ years of professional experience building web
+            applications with PHP, CodeIgniter and MySQL. My current project,
+            SecureAuth, uses Node.js, Express.js and MongoDB.
           </p>
 
           <div className="hero-actions">
@@ -161,15 +160,15 @@ function App() {
 
         <article className="about-card">
           <span className="about-number">03</span>
-          <h3>What's Next</h3>
+          <h3>MERN Stack</h3>
           <p>
-            Strengthening my modern JavaScript skills through
-            hands-on projects and continuous practice.
+            I use React for this portfolio and Node.js, Express.js and
+            MongoDB for SecureAuth.
           </p>
           <div className="skill-tags">
             <span>React</span>
             <span>Node.js</span>
-            <span>Express</span>
+            <span>Express.js</span>
             <span>MongoDB</span>
           </div>
         </article>
@@ -287,9 +286,9 @@ function App() {
     </div>
 
     <p className="projects-intro">
-      My portfolio is live. I'm planning a Task Manager
-      and an API Dashboard next. I'll add their live demos
-      and source code once the projects are built and deployed.
+      My current project is SecureAuth. It tackles a practical question:
+      how can you sign out a lost device while staying signed in on your laptop?
+      <a href="#secureauth"> Explore SecureAuth ↓</a>
     </p>
   </div>
 
@@ -322,7 +321,7 @@ function App() {
         <h3>Developer Portfolio</h3>
         <p>
           A personal website built from scratch to present
-          my experience, skills, and future development work.
+          my experience, skills, and current projects.
         </p>
 
         <div className="skill-tags">
@@ -350,9 +349,58 @@ function App() {
       </div>
     </article>
 
+    <article className="project-card project-featured" id="secureauth">
+      <div className="project-art task-art">
+        <span className="project-art-label">02 / AUTHENTICATION</span>
+
+        <div className="mock-panel">
+          <div className="mock-panel-heading">
+            <span>Device sessions</span>
+            <span className="mock-add">2</span>
+          </div>
+
+          <div className="mock-task">
+            <i />
+            <span>Chrome · This device</span>
+          </div>
+
+          <div className="mock-task">
+            <i />
+            <span>Edge · Active</span>
+          </div>
+
+          <div className="mock-task faded">
+            <i />
+            <span>Private window · Signed out</span>
+          </div>
+        </div>
+
+        <span className="project-status in-progress">IN PROGRESS</span>
+        </div>
+
+        <div className="project-details">
+          <p className="project-category">PROJECT 02</p>
+          <h3>SecureAuth</h3>
+          <p>
+            I built a sign-in system that lets users review active sessions and
+            sign out one device without interrupting the others. Each session
+            has its own refresh token. I tested the logout flow in three
+            independent browser sessions.
+          </p>
+
+          <div className="skill-tags">
+            <span>Express.js</span>
+            <span>Node.js</span>
+            <span>MongoDB</span>
+            <span>JWT</span>
+            <span>EJS</span>
+          </div>
+        </div>
+      </article>
+
     <article className="project-card">
       <div className="project-art task-art">
-        <span className="project-art-label">02 / FULL-STACK</span>
+        <span className="project-art-label">03 / FULL-STACK</span>
 
         <div className="mock-panel">
           <div className="mock-panel-heading">
@@ -380,7 +428,7 @@ function App() {
         </div>
 
         <div className="project-details">
-          <p className="project-category">PROJECT 02</p>
+          <p className="project-category">PROJECT 03</p>
           <h3>Task Manager</h3>
           <p>
             A full-stack application to create tasks, update
@@ -397,7 +445,7 @@ function App() {
 
       <article className="project-card">
         <div className="project-art api-art">
-          <span className="project-art-label">03 / DEVELOPER TOOLS</span>
+          <span className="project-art-label">04 / DEVELOPER TOOLS</span>
 
           <div className="api-window">
             <div className="api-window-heading">
@@ -416,7 +464,7 @@ function App() {
               </div>
 
               <div className="project-details">
-                <p className="project-category">PROJECT 03</p>
+                <p className="project-category">PROJECT 04</p>
                 <h3>API Dashboard</h3>
                 <p>
                   A dashboard concept for exploring API responses,
